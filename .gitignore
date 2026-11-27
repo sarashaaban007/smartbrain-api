@@ -1,0 +1,18 @@
+#mojlled almktabat
+node_modules/
+
+.env
+.env.local
+.env.*.local
+
+# mlfat alsjllat wl akhta2
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# mlfat nzam altch8il w m7rer al akwad
+.DS_Store
+Thumbs.debug
+.vscode/
