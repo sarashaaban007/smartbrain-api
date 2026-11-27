@@ -39,6 +39,6 @@ app.put("/image",HandleRank(db))
 
 //listen Port
 const PORT= process.env.PORT || 3000;
-apps.listen(PORT,()=>{
+app.listen(PORT,()=>{
 console.log(`Server4 is listining on port ${PORT}`)
 })
